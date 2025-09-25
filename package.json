@@ -1,0 +1,40 @@
+{
+  "name": "wifi-scanner-mern",
+  "version": "1.0.0",
+  "description": "MERN Stack Wi-Fi Network Scanner Application",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-server": "cd server && npm install",
+    "install-client": "cd client && npm install",
+    "install-all": "npm run install-server && npm run install-client",
+    "start": "cd server && npm start",
+    "heroku-postbuild": "npm run install-all && npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/wifi-scanner-mern.git"
+  },
+  "keywords": [
+    "wifi",
+    "network",
+    "scanner",
+    "mern",
+    "react",
+    "nodejs",
+    "powershell",
+    "windows"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
